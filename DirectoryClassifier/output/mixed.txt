@@ -1,0 +1,32 @@
+=== MIXED_COLLECTION (6) ===
+
+PATH: /Users/eyyupildem/desktop/staj/authgate
+SCORES: P:0 T:40
+RULES:
+ - Rule 1: Container Rejection (Contains Sub-Projects)
+-
+PATH: /Users/eyyupildem/desktop/staj/C#/interfaces
+SCORES: P:0 T:40
+RULES:
+ - Rule 1: Container Rejection (Contains Sub-Projects)
+-
+PATH: /Users/eyyupildem/desktop/staj/C#/learn-stuff /sqlconnection
+SCORES: P:0 T:40
+RULES:
+ - Rule 1: Container Rejection (Contains Sub-Projects)
+-
+PATH: /Users/eyyupildem/desktop/staj/patikadevodevler/ortalamaHesaplama
+SCORES: P:0 T:40
+RULES:
+ - Rule 1: Container Rejection (Contains Sub-Projects)
+-
+PATH: /Users/eyyupildem/desktop/staj/patikadevodevler/WriteCycle
+SCORES: P:0 T:40
+RULES:
+ - Rule 1: Container Rejection (Contains Sub-Projects)
+-
+PATH: /Users/eyyupildem/desktop/staj/patikadevodevler/WriteTringle
+SCORES: P:0 T:40
+RULES:
+ - Rule 1: Container Rejection (Contains Sub-Projects)
+-

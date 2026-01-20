@@ -1,0 +1,14 @@
+/Users/eyyupildem/desktop/staj/authgate/AuthGate.Api
+/Users/eyyupildem/desktop/staj/authgate/AuthGate.Application
+/Users/eyyupildem/desktop/staj/authgate/AuthGate.Domain
+/Users/eyyupildem/desktop/staj/authgate/AuthGate.Persistance
+/Users/eyyupildem/desktop/staj/AzureSqlTest
+/Users/eyyupildem/desktop/staj/C#/interfaces/şirket
+/Users/eyyupildem/desktop/staj/C#/json
+/Users/eyyupildem/desktop/staj/C#/learn-stuff /sqlconnection/sqltest
+/Users/eyyupildem/desktop/staj/C#/personel_takip_sistemi/peronel_manager
+/Users/eyyupildem/desktop/staj/C#/student_managment
+/Users/eyyupildem/desktop/staj/patikadevodevler/ortalamaHesaplama/ortalamaHesaplama
+/Users/eyyupildem/desktop/staj/patikadevodevler/WriteCycle/WriteCycle
+/Users/eyyupildem/desktop/staj/patikadevodevler/WriteTringle/WriteTringle
+/Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem

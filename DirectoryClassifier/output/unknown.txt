@@ -1,0 +1,113 @@
+=== UNKNOWN (37) ===
+
+PATH: /Users/eyyupildem/desktop/staj
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/authgate/AuthGate.Api/Properties
+SCORES: P:20 T:20
+-
+PATH: /Users/eyyupildem/desktop/staj/authgate/AuthGate.Application/DTO
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/authgate/AuthGate.Application/Features
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/authgate/AuthGate.Application/Features/Commands
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/authgate/AuthGate.Application/Features/Queries
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/C#
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/C#/personel_takip_sistemi
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/patikadevodevler
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/app
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/app/(login)
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/app/(tabs)
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/assets
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/assets/fonts
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/assets/images
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/components
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/components/ui
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/constants
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/context
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstApp
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstApp.xcodeproj
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstApp.xcodeproj/project.xcworkspace
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstApp.xcodeproj/project.xcworkspace/xcshareddata
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstApp.xcodeproj/project.xcworkspace/xcshareddata/swiftpm
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstApp.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/configuration
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstApp.xcodeproj/project.xcworkspace/xcuserdata
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstApp.xcodeproj/project.xcworkspace/xcuserdata/eyyupildem.xcuserdatad
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstApp.xcodeproj/xcuserdata
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstApp.xcodeproj/xcuserdata/eyyupildem.xcuserdatad
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstApp.xcodeproj/xcuserdata/eyyupildem.xcuserdatad/xcschemes
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstApp/FirstApp.docc
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstApp/FirstApp.docc/Resources
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/FirstApp/FirstAppTests
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/hooks
+SCORES: P:0 T:40
+-
+PATH: /Users/eyyupildem/desktop/staj/ReactNative/SchoolManagementSystem/scripts
+SCORES: P:0 T:40
+-
